@@ -1,2 +1,2 @@
 # MarsDet
-A self-build Mars Geo Dataset
+The dataset will be released upon paper acceptance.
